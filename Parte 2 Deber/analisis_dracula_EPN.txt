@@ -1,0 +1,24 @@
+=== REPORTE DE ANÁLISIS DE TEXTO: DRÁCULA ===
+Tiempo total de procesamiento: 180.3757 segundos
+---------------------------------------------
+TOP 20 PALABRAS MÁS FRECUENTES:
+1. the: 7916 incidencias
+2. and: 5907 incidencias
+3. i: 4844 incidencias
+4. to: 4664 incidencias
+5. of: 3633 incidencias
+6. a: 2957 incidencias
+7. he: 2580 incidencias
+8. in: 2511 incidencias
+9. that: 2488 incidencias
+10. it: 2175 incidencias
+11. was: 1881 incidencias
+12. as: 1591 incidencias
+13. we: 1552 incidencias
+14. for: 1538 incidencias
+15. is: 1505 incidencias
+16. his: 1472 incidencias
+17. me: 1457 incidencias
+18. you: 1413 incidencias
+19. not: 1401 incidencias
+20. with: 1287 incidencias
